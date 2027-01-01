@@ -161,8 +161,8 @@
     "adHocMoeglich": true,
     "preisAdHocDC": null,
     "grundgebuehr": 0.00,
-    "preisAC": 0.29,
-    "preisDC": 0.47,
+    "preisAC": 0.27,
+    "preisDC": 0.45,
     "ladekarteKosten": 0.00,
     "blockiergebuehrAbMin": 0,
     "bemerkung": "Direkt mit Giro-/Kreditkarte am Terminal während Öffnungszeiten"
@@ -178,7 +178,7 @@
     "preisAC": 0.52,
     "preisDC": 0.62,
     "ladekarteKosten": 0.00,
-    "blockiergebuehrAbMin": 240,
+    "blockiergebuehrAbMin": 60,
     "bemerkung": "Großes Roaming-Netz, Ad-hoc an Shell-Säulen ca. 0,79 €"
   },
   {
@@ -187,7 +187,7 @@
     "tarifName": "InCharge",
     "domain": "vattenfall.de",
     "adHocMoeglich": true,
-    "preisAdHocDC": 0.69,
+    "preisAdHocDC": 0.49,
     "grundgebuehr": 0.00,
     "preisAC": 0.47,
     "preisDC": 0.49,
@@ -271,10 +271,10 @@
     "tarifName": "eCharge App / Ad-hoc",
     "domain": "kaufland.de",
     "adHocMoeglich": true,
-    "preisAdHocDC": null,
+    "preisAdHocDC": 0.56,
     "grundgebuehr": 0.00,
-    "preisAC": 0.29,
-    "preisDC": 0.47,
+    "preisAC": 0.27,
+    "preisDC": 0.45,
     "ladekarteKosten": 0.00,
     "blockiergebuehrAbMin": 0,
     "bemerkung": "Günstiges Laden beim Einkaufen per App oder Karte"
@@ -299,13 +299,13 @@
     "tarifName": "Flex",
     "domain": "eon.de",
     "adHocMoeglich": true,
-    "preisAdHocDC": 0.79,
+    "preisAdHocDC": 0.69,
     "grundgebuehr": 0.00,
-    "preisAC": 0.59,
-    "preisDC": 0.72,
+    "preisAC": 0.58,
+    "preisDC": 0.69,
     "ladekarteKosten": 0.00,
     "blockiergebuehrAbMin": 240,
-    "bemerkung": "Europaweites Roaming-Netz, Ad-hoc an E.ON-Säulen 0,79 €"
+    "bemerkung": "Europaweites Roaming-Netz, Ad-hoc an E.ON-Säulen 0,69 €"
   },
   {
     "id": 23,
@@ -318,7 +318,7 @@
     "preisAC": 0.41,
     "preisDC": 0.67,
     "ladekarteKosten": 0.00,
-    "blockiergebuehrAbMin": 240,
+    "blockiergebuehrAbMin": 60,
     "bemerkung": "100 % Ökostrom per App/Ladekarte im Roaming-Verbund"
   },
   {
@@ -345,7 +345,7 @@
     "grundgebuehr": 0.00,
     "preisAC": 0.52,
     "preisDC": 0.60,
-    "ladekarteKosten": 19.90,
+    "ladekarteKosten": 14.90,
     "blockiergebuehrAbMin": 0,
     "bemerkung": "Sehr stark in Frankreich & Südeuropa (nur Karte/App)"
   },
@@ -357,10 +357,10 @@
     "adHocMoeglich": false,
     "preisAdHocDC": null,
     "grundgebuehr": 3.99,
-    "preisAC": 0.45,
+    "preisAC": 0.54,
     "preisDC": 0.54,
     "ladekarteKosten": 0.00,
-    "blockiergebuehrAbMin": 180,
+    "blockiergebuehrAbMin": 45,
     "bemerkung": "Vorteilspreise bei Ionity & Audi Charging Hubs (nur App/Karte)"
   },
   {
@@ -388,7 +388,7 @@
     "preisAC": 0.39,
     "preisDC": 0.49,
     "ladekarteKosten": 0.00,
-    "blockiergebuehrAbMin": 240,
+    "blockiergebuehrAbMin": 90,
     "bemerkung": "Nur für Mercedes-Fahrer, feste Preise per Karte/App"
 },
 {
@@ -397,12 +397,12 @@
     "tarifName": "SWM Ladekarte",
     "domain": "swm.de",
     "adHocMoeglich": true,
-    "preisAdHocDC": 0.69,
+    "preisAdHocDC": 0.79,
     "grundgebuehr": 0.00,
     "preisAC": 0.49,
     "preisDC": 0.69,
     "ladekarteKosten": 11.90,
-    "blockiergebuehrAbMin": 240,
+    "blockiergebuehrAbMin": 0,
     "bemerkung": "Sehr günstig im Ladenetz-Verbund, Ad-hoc per QR/Karte"
 },
 {
@@ -425,12 +425,12 @@
     "tarifName": "Ad-hoc / App",
     "domain": "lidl.de",
     "adHocMoeglich": true,
-    "preisAdHocDC": 0.79,
+    "preisAdHocDC": 0.78,
     "grundgebuehr": 0.00,
-    "preisAC": 0.29,
-    "preisDC": 0.44,
+    "preisAC": 0.27,
+    "preisDC": 0.45,
     "ladekarteKosten": 0.00,
-    "blockiergebuehrAbMin": 240,
+    "blockiergebuehrAbMin": 0,
     "bemerkung": "Direkt mit Giro-/Kreditkarte am Terminal während Öffnungszeiten"
 },
 {
