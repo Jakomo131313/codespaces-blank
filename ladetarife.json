@@ -5,13 +5,13 @@
     "tarifName": "S (Standard)",
     "domain": "enbw.com",
     "adHocMoeglich": true,
-    "preisAdHocDC": 0.79,
+    "preisAdHocDC": 0.77,
     "grundgebuehr": 0.00,
     "preisAC": 0.54,
     "preisDC": 0.54,
     "ladekarteKosten": 9.90,
     "blockiergebuehrAbMin": 240,
-    "bemerkung": "An EnBW-Säulen 0,56 €, Ad-hoc per Karte 0,79 €"
+    "bemerkung": "An EnBW-Säulen 0,56 €, Ad-hoc per Karte 0,77 €"
   },
   {
     "id": 2,
@@ -19,13 +19,13 @@
     "tarifName": "M",
     "domain": "enbw.com",
     "adHocMoeglich": true,
-    "preisAdHocDC": 0.79,
+    "preisAdHocDC": 0.77,
     "grundgebuehr": 5.99,
     "preisAC": 0.44,
     "preisDC": 0.44,
     "ladekarteKosten": 0.00,
     "blockiergebuehrAbMin": 240,
-    "bemerkung": "46 ct an EnBW-Säulen, Roaming 56–89 ct"
+    "bemerkung": "44 ct an EnBW-Säulen, Roaming 54–89 ct"
   },
   {
     "id": 3,
@@ -33,13 +33,13 @@
     "tarifName": "L",
     "domain": "enbw.com",
     "adHocMoeglich": true,
-    "preisAdHocDC": 0.79,
+    "preisAdHocDC": 0.77,
     "grundgebuehr": 11.99,
     "preisAC": 0.37,
     "preisDC": 0.37,
     "ladekarteKosten": 0.00,
     "blockiergebuehrAbMin": 240,
-    "bemerkung": "39 ct an EnBW-Schnellladern, ideal für Vielfahrer"
+    "bemerkung": "37 ct an EnBW-Schnellladern, ideal für Vielfahrer"
   },
   {
     "id": 4,
@@ -116,8 +116,8 @@
     "anbieterName": "Maingau",
     "tarifName": "Autostrom (Kunden)",
     "domain": "maingau-energie.de",
-    "adHocMoeglich": false,
-    "preisAdHocDC": null,
+    "adHocMoeglich": true,
+    "preisAdHocDC": 0.82,
     "grundgebuehr": 0.00,
     "preisAC": 0.42,
     "preisDC": 0.52,
@@ -130,8 +130,8 @@
     "anbieterName": "Maingau",
     "tarifName": "Autostrom (Normal)",
     "domain": "maingau-energie.de",
-    "adHocMoeglich": false,
-    "preisAdHocDC": null,
+    "adHocMoeglich": true,
+    "preisAdHocDC": 0,82,
     "grundgebuehr": 0.00,
     "preisAC": 0.52,
     "preisDC": 0.62,
