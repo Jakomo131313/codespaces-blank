@@ -145,13 +145,13 @@
     "tarifName": "ADAC e-Charge",
     "domain": "aral.de",
     "adHocMoeglich": true,
-    "preisAdHocDC": 0.79,
+    "preisAdHocDC": 0.76,
     "grundgebuehr": 0.00,
     "preisAC": 0.52,
     "preisDC": 0.52,
     "ladekarteKosten": 0.00,
     "blockiergebuehrAbMin": 45,
-    "bemerkung": "Nur für ADAC-Mitglieder; Aral Ad-hoc kostet 0,79 €"
+    "bemerkung": "Nur für ADAC-Mitglieder; Aral Ad-hoc kostet 0,76 €"
   },
   {
     "id": 12,
@@ -453,7 +453,7 @@
     "tarifName": "Extra-Tarif",
     "domain": "aral.de",
     "adHocMoeglich": true,
-    "preisAdHocDC": 0.79,
+    "preisAdHocDC": 0.76,
     "grundgebuehr": 2.99,
     "preisAC": 0.38,
     "preisDC": 0.51,
